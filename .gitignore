@@ -1,0 +1,10 @@
+# RStudio project state (local, machine-specific)
+.Rproj.user/
+
+# Claude Code local tool config (not project content)
+.claude/
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
